@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - OpenSesame Reads</title>
+  <meta name="description" content="Privacy Policy for OpenSesame Reads. Learn how we handle your local comic book files and utilize third-party services.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="assets/images/icon.svg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="header-logo">
+        <img src="assets/images/icon.svg" alt="OpenSesame Reads Logo" class="logo-img">
+        <span>OpenSesame Reads</span>
+      </a>
+      
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link" id="nav-link-home">Home</a></li>
+        <li><a href="privacy.html" class="nav-link active" id="nav-link-privacy">Privacy Policy</a></li>
+        <li><a href="terms.html" class="nav-link" id="nav-link-terms">Terms of Service</a></li>
+      </ul>
+      
+      <div class="nav-actions">
+        <button class="btn-icon theme-toggle" id="theme-toggle-btn" aria-label="Toggle dark mode">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+        <button class="hamburger" id="hamburger-menu-btn" aria-label="Open navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header Hero -->
+    <section class="legal-hero">
+      <div class="container">
+        <h1>Privacy Policy</h1>
+        <p>Last updated: June 24, 2026</p>
+      </div>
+    </section>
+
+    <!-- Legal Copy Content -->
+    <section class="legal-container">
+      <article class="legal-content">
+        <p>OpenSesame Reads ("we", "our", or "us") operates the OpenSesame Reads mobile application for Android. We are committed to protecting your privacy and ensuring you have a secure experience when using our app.</p>
+        <p>This Privacy Policy explains how we handle information when you use our application.</p>
+
+        <h3>1. Information Collection and Use</h3>
+        <p>OpenSesame Reads is designed to be a local utility comic reader.</p>
+        <ul>
+          <li><strong>Local Comic Files:</strong> The app opens, parses, and displays comic book archives (CBZ, CBR, ZIP, RAR) directly from your device's storage. We do <strong>not</strong> upload, transfer, copy, or store your comic files or reading progress to any external servers. All processing and storage of reading progress occur strictly on your local device.</li>
+          <li><strong>Device Permissions:</strong> To import and read your files, the app requests storage access permissions (such as via the Android Storage Access Framework). These permissions are used exclusively to locate, read, and cache the comic books you choose to open in the app.</li>
+        </ul>
+
+        <h3>2. Third-Party Services</h3>
+        <p>To support development, improve stability, and provide ads, our app utilizes third-party services that may collect information used to identify you.</p>
+        <p>These third-party providers include:</p>
+        <ul>
+          <li><strong>Google Mobile Ads (AdMob):</strong> Used to display ads within the app. AdMob may collect and use device identifiers (such as the Android Advertising ID) to serve personalized or non-personalized ads.</li>
+          <li><strong>Firebase Analytics & Crashlytics:</strong> Used to monitor app stability, analyze usage behavior, and log crash reports. This data is fully anonymized and helps us identify and fix bugs to improve the reader's performance.</li>
+        </ul>
+        <p>We encourage you to review the privacy policies of these third-party service providers:</p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play Services Privacy Policy</a></li>
+          <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">AdMob Privacy Policy</a></li>
+          <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Google Analytics for Firebase Privacy Policy</a></li>
+        </ul>
+
+        <h3>3. Security of Your Data</h3>
+        <p>We take the security of your data seriously. Because all your comic books, files, and library layouts are stored locally on your device, their security depends on your device's overall safety. We recommend keeping your operating system updated and using security locks.</p>
+
+        <h3>4. Children’s Privacy</h3>
+        <p>Our services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so we can take necessary actions.</p>
+
+        <h3>5. Changes to This Privacy Policy</h3>
+        <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page. You are advised to review this Privacy Policy periodically for any changes.</p>
+
+        <h3>6. Contact Us</h3>
+        <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:</p>
+        <ul>
+          <li><strong>Email:</strong> <a href="mailto:support@opensesamereads.com">support@opensesamereads.com</a></li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <a href="index.html" class="footer-brand" id="footer-logo">
+        <img src="assets/images/icon.svg" alt="OpenSesame Reads Logo" class="logo-img">
+        <span>OpenSesame Reads</span>
+      </a>
+      <p class="footer-copy" id="footer-copyright-text">© 2026 OpenSesame Reads. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="privacy.html" id="footer-privacy-link">Privacy Policy</a></li>
+        <li><a href="terms.html" id="footer-terms-link">Terms of Service</a></li>
+        <li><a href="index.html#support" id="footer-support-link">Support</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Script for Theme Toggle & Mobile Menu -->
+  <script>
+    // Theme Toggle Logic
+    const themeToggleBtn = document.getElementById('theme-toggle-btn');
+    const getPreferredTheme = () => {
+      const stored = localStorage.getItem('theme');
+      if (stored) return stored;
+      return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    };
+    
+    let currentTheme = getPreferredTheme();
+    document.documentElement.setAttribute('data-theme', currentTheme);
+    
+    themeToggleBtn.addEventListener('click', () => {
+      currentTheme = currentTheme === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', currentTheme);
+      localStorage.setItem('theme', currentTheme);
+    });
+
+    // Mobile Hamburger Menu
+    const hamburgerBtn = document.getElementById('hamburger-menu-btn');
+    const navMenu = document.getElementById('nav-menu');
+    
+    hamburgerBtn.addEventListener('click', () => {
+      hamburgerBtn.classList.toggle('open');
+      navMenu.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
